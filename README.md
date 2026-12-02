@@ -1,4 +1,3 @@
 - 👋 Hi, I’m @jayhan94.
-- 👀 I’m interested in ***AI*** and ***Data Analysis*** technology.
-- 🌱 I’m currently learning typescript stack to build a beautiful web.
-- 📫 How to reach me: feynmanhan94@gmail.com, https://x.com/JayHan1211, https://www.producthunt.com/@_doki.
+- 👀 I’m interested in ***Data Analysis*** technology.
+- 📫 How to reach me: feynmanhan94@gmail.com, https://x.com/JayHan1211
